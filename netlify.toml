@@ -1,0 +1,5 @@
+# The site is a static page that lives at the root of the repository.
+# Publishing "." overrides the dashboard publish directory ("GreenLeaf profile"),
+# which does not exist in this repository and caused builds to fail.
+[build]
+  publish = "."
